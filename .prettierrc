@@ -1,0 +1,10 @@
+{
+	"tabWidth": 2,
+	"useTabs": false,
+	"printWidth": 120,
+	"singleQuote": false,
+	"htmlWhitespaceSensitivity": "ignore",
+	"proseWrap": "preserve",
+	"endOfLine": "lf"
+}
+

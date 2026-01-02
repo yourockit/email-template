@@ -1,0 +1,33 @@
+{
+  "type": "module",
+  "name": "gulp-pug-mjml-mailing",
+  "version": "1",
+  "description": "Workflow for mailing creation from MJML to HTML from pug",
+  "main": "gulpfile.js",
+  "author": "renaco",
+  "devDependencies": {
+    "browser-sync": "3.0.4",
+    "gulp": "^4.0.2",
+    "gulp-concat-css": "^3.1.0",
+    "gulp-htmlmin": "5.0.1",
+    "gulp-mjml": "^4.0.2",
+    "gulp-pug": "5.0.0",
+    "gulp-rename": "2.1.0",
+    "mjml": "^4.18.0"
+  },
+  "scripts": {
+    "clean": "rm -rf node_modules && rm package-lock.json",
+    "compile": "gulp mjml",
+    "build": "gulp build",
+    "preinstall": "npx npm-force-resolutions",
+    "start": "gulp",
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "watch": "gulp watch"
+  },
+  "resolutions": {
+    "graceful-fs": "4.2.4"
+  },
+  "dependencies": {
+    "del": "^8.0.1"
+  }
+}

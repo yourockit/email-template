@@ -1,0 +1,88 @@
+mjml(lang="en")
+
+    mj-head
+        include ./attributes
+        include ./style
+
+    mj-body
+        mj-section(padding='0 !important' border-radius='30px 30px 0px 0px' css-class='banner-section')
+            mj-image(src='../img/banner.png' width='600px' align='center')
+
+        mj-hero(background-color='#F6F6F6' padding='24px' border-radius='0px 0px 30px 30px' css-class='hero-section')
+            mj-text(color='#2D3135')
+                h3| Hi,
+
+            mj-spacer(height='24px')
+
+            mj-text(css-class='body-text')
+                | We received a request to reset the password for your SmoothTime account. Click the button below to create a new password:
+
+
+            mj-spacer(height='24px')
+
+            mj-button(href='https://example.com/reset-password' padding='0' color='#ffffff !important' css-class='button')
+                | Reset Password
+
+
+            mj-spacer(height='14px')
+
+            mj-text(css-class='body-text')
+                | or
+
+
+            mj-spacer(height='14px')
+
+            mj-text(css-class='body-text')
+                | Copy and paste this link in your browser:
+            
+            mj-spacer(height='10px')
+
+            mj-text(css-class='body-text')
+                a(href='https://example.com/reset-password') https://example.com/reset-password
+
+            mj-spacer(height='28px')
+
+            mj-section(padding='0')
+                mj-section(background-color='#9cfe7522' padding='12px 32px 12px 16px' border-left='4px solid #50ab2c' border-radius='4px' css-class='section')
+                    mj-text(color='#50ab2c' align='left' css-class='body-text')
+                        | ⏱️ Link Expiration
+
+                    mj-spacer(height='8px')
+
+                    mj-text(align='left' css-class='body-text')
+                        | This reset link expires in
+
+            mj-spacer(height='24px')
+
+            mj-section(padding='0')
+                mj-section(background-color='#fee0752a' padding='12px 32px 12px 16px' border-left='4px solid #f57f17' border-radius='4px' css-class='section')
+                    mj-text(color='#f57f17' align='left' css-class='body-text')
+                        | 🔒 Security Notice
+
+                    mj-spacer(height='8px')
+
+                    mj-text(align='left' css-class='body-text')
+                        ul
+                            li Never share this link with anyone
+                            li If you didn't request this reset, <a href="https://example.com/contact-support">contact support</a> immediately
+                            li We'll never ask for your password via email
+
+            mj-spacer(height='18px')
+
+            mj-section(padding='0' padding-left='4px')
+                mj-text(align='left')
+                    | Request submitted:                
+
+        mj-spacer(height='28px')
+
+        mj-section(padding='0' css-class='section')
+            mj-divider(border-color='#0000004D' border-width='1px')
+
+            mj-spacer(height='16px')
+
+            mj-section
+                mj-text(color='#2D3135')
+                    | © SmoothTime. All rights reserved.
+
+                mj-text
+                    a(href="https://example.com/contact-support") Contact Support

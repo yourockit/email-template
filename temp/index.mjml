@@ -1,0 +1,108 @@
+
+<mjml lang="en">
+  <mj-head>
+    <mj-breakpoint width="390px"></mj-breakpoint>
+    <mj-attributes>
+      <mj-body background-color="#FFF"></mj-body>
+      <mj-all font-family="Arial, sans-serif"></mj-all>
+      <mj-section padding="0 30px 30px 30px" align="center"></mj-section>
+      <mj-text line-height="24px" color="#808080" align="center" padding="0" margin="0"></mj-text>
+      <mj-button background-color="#7AD456" color="#000000" line-height="36px" border-radius="14px" text-decoration="none"></mj-button>
+    </mj-attributes>
+    <mj-style>
+      ul {
+          padding-left: 16px !important;
+          margin: 0px !important;
+      }
+      a {
+          color: #50AB2C !important;
+      }
+      h3 {
+          margin: 0px !important;
+          padding: 0px !important;
+          font-weight: 400 !important;
+      }
+      .section table tbody tr td div,
+      .hero-section  table  tbody  tr  td  div {
+          font-size: 16px !important;
+      }
+      .button  table  tbody  tr  td  a{
+          font-size: 16px !important;
+          line-height: 36px !important;
+      }
+      
+      @media (max-width:390px) {
+          .banner-section {
+              border-radius: 12px 12px 0px 0px !important;
+          }
+          .hero-section > table > tbody > tr > td {
+              padding: 16px 8px !important;
+              border-radius: 0px 0px 12px 12px !important;
+          }
+          .section table tbody tr td div,
+          .hero-section  table  tbody  tr  td  div {
+              font-size: 12px !important;
+          }
+          .button  table  tbody  tr  td  a{
+              font-size: 12px !important;
+              line-height: 24px !important;
+          }
+      }
+    </mj-style>
+  </mj-head>
+  <mj-body>
+    <mj-section padding="0 !important" border-radius="30px 30px 0px 0px" css-class="banner-section">
+      <mj-image src="../img/banner.png" width="600px" align="center"></mj-image>
+    </mj-section>
+    <mj-hero background-color="#F6F6F6" padding="24px" border-radius="0px 0px 30px 30px" css-class="hero-section">
+      <mj-text color="#2D3135">
+        <h3>Hi,</h3>
+      </mj-text>
+      <mj-spacer height="24px"></mj-spacer>
+      <mj-text css-class="body-text">We received a request to reset the password for your SmoothTime account. Click the button below to create a new password:</mj-text>
+      <mj-spacer height="24px"></mj-spacer>
+      <mj-button href="https://example.com/reset-password" padding="0" color="#ffffff !important" css-class="button">Reset Password</mj-button>
+      <mj-spacer height="14px"></mj-spacer>
+      <mj-text css-class="body-text">or</mj-text>
+      <mj-spacer height="14px"></mj-spacer>
+      <mj-text css-class="body-text">Copy and paste this link in your browser:</mj-text>
+      <mj-spacer height="10px"></mj-spacer>
+      <mj-text css-class="body-text"><a href="https://example.com/reset-password">https://example.com/reset-password</a></mj-text>
+      <mj-spacer height="28px"></mj-spacer>
+      <mj-section padding="0">
+        <mj-section background-color="#9cfe7522" padding="12px 32px 12px 16px" border-left="4px solid #50ab2c" border-radius="4px" css-class="section">
+          <mj-text color="#50ab2c" align="left" css-class="body-text">⏱️ Link Expiration</mj-text>
+          <mj-spacer height="8px"></mj-spacer>
+          <mj-text align="left" css-class="body-text">This reset link expires in</mj-text>
+        </mj-section>
+      </mj-section>
+      <mj-spacer height="24px"></mj-spacer>
+      <mj-section padding="0">
+        <mj-section background-color="#fee0752a" padding="12px 32px 12px 16px" border-left="4px solid #f57f17" border-radius="4px" css-class="section">
+          <mj-text color="#f57f17" align="left" css-class="body-text">🔒 Security Notice</mj-text>
+          <mj-spacer height="8px"></mj-spacer>
+          <mj-text align="left" css-class="body-text">
+            <ul>
+              <li>Never share this link with anyone</li>
+              <li>If you didn't request this reset, <a href="https://example.com/contact-support">contact support</a> immediately</li>
+              <li>We'll never ask for your password via email</li>
+            </ul>
+          </mj-text>
+        </mj-section>
+      </mj-section>
+      <mj-spacer height="18px"></mj-spacer>
+      <mj-section padding="0" padding-left="4px">
+        <mj-text align="left">Request submitted:                </mj-text>
+      </mj-section>
+    </mj-hero>
+    <mj-spacer height="28px"></mj-spacer>
+    <mj-section padding="0" css-class="section">
+      <mj-divider border-color="#0000004D" border-width="1px"></mj-divider>
+      <mj-spacer height="16px"></mj-spacer>
+      <mj-section>
+        <mj-text color="#2D3135">© SmoothTime. All rights reserved.</mj-text>
+        <mj-text><a href="https://example.com/contact-support">Contact Support</a></mj-text>
+      </mj-section>
+    </mj-section>
+  </mj-body>
+</mjml>
